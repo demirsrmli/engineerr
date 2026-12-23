@@ -135,6 +135,11 @@ This assumes you extracted the dial package into `dial/`. The tool preserves par
 | OBJ + MTL | Mesh editing and material interchange | Keep both files together. Coordinates are in mm, Z up. |
 | GLB | Portable product previews | Meters, Y up, static meshes and solid-color materials. No animation or UV authoring. |
 
+## From sketches to CAD and preliminary strength analysis
+
+- Convert a dimensioned drawing into an editable CAD generator. The [sketch workflow](skills/engineerr/references/sketch.md) includes a structured JSON polygon-to-solid tool with circular through holes and checked STEP, STL and 3MF export.
+- Use the [structural screening guide](skills/engineerr/references/strength.md) and its bundled calculator to estimate nominal bending stress and deflection for two idealized rectangular beam cases. For more complex shapes, the skill can prepare or run an installed FEM solver when available. This is not a bundled general-purpose FEA solver or a certification of strength.
+
 ## Field guides
 
 - [Industrial design](skills/engineerr/references/industrial.md) covers datums, enclosures, control surfaces, brackets and mechanisms.

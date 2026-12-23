@@ -1,6 +1,6 @@
 ---
 name: engineerr
-description: "Design and deliver industrial products, dimensioned mechanical parts, assemblies, general 3D assets and 3D-printable prototypes. Use for parametric CAD, enclosure and fixture design, DFM reviews, fit coupons, creating or revising solids, artistic modeling, mesh repair, exchanging STEP/STP, STL, OBJ/MTL, GLB or 3MF, and multicolor printing with four or more colors. Convert sketches, reference photos and measurements into editable, checked geometry. Turkish triggers include endüstriyel tasarım, 3B model, baskıya hazır parça, çok renkli 3MF, tolerans, geçme, teknik çizim and montaj. Produce actual files when requested, explain unresolved interfaces and distinguish digital checks from a physical print."
+description: "Design and deliver industrial products, dimensioned mechanical parts, assemblies, general 3D assets and 3D-printable prototypes. Use for parametric CAD, enclosure and fixture design, DFM reviews, preliminary strength and deflection analysis, fit coupons, creating or revising solids, artistic modeling, mesh repair, exchanging STEP/STP, STL, OBJ/MTL, GLB or 3MF, and multicolor printing with four or more colors. Convert sketches, reference photos and measurements into editable, checked geometry. Turkish triggers include endüstriyel tasarım, 3B model, baskıya hazır parça, çok renkli 3MF, tolerans, geçme, dayanım analizi, teknik çizim and montaj. Produce actual files when requested, explain unresolved interfaces and distinguish digital checks from a physical print."
 ---
 
 # Engineerr
@@ -18,6 +18,8 @@ Read the relevant field guides before modeling. Combine paths when needed.
 | Sculpture, asset, visualization, presentation | [Mesh and scene design](references/mesh.md) | Editable scene or generator, materials and scale |
 | Multicolor, part splitting or slicer handoff | [Color and 3MF](references/color.md) | Aligned volumes, color map, slicer fallback |
 | File creation, conversion, scripts and debugging | [Tool recipes](references/tools.md) | Executed generator, requested files and readback |
+| Text, dimensioned sketch, orthographic photo or existing CAD | [Sketch-to-CAD](references/sketch.md) | Dimension ledger, editable generator, checked STEP and print files |
+| Load, stiffness or structural comparison | [Structural screening](references/strength.md) | Explicit assumptions, calculated stress and deflection, optional solver study |
 | Final inspection, rights and release | [Verification](references/verification.md) | Evidence, provenance and a short handoff |
 
 ## 1. Establish design intent
@@ -50,6 +52,10 @@ Work from large masses to secondary features. Align seams with changes of surfac
 ### Process pass
 
 Select an orientation for each part. Identify overhangs, unsupported islands, trapped voids, machining access and potential weak planes. Compare alternative splits before adding support. Preserve critical faces. Build a coupon when fit depends on an uncalibrated process.
+
+### Structural pass (when requested)
+
+Use the structural guide to establish load cases, supports, material data and failure modes. Run the bundled analytical calculator only for its supported idealized beam cases. For other geometries, use an appropriate installed solver and report convergence and limitations; never invent simulation outputs or use a simplified check to certify safety.
 
 ### Color pass
 

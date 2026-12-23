@@ -137,6 +137,11 @@ Tek parça STL’nin farklı bölgelerine ayrı renkler vermek için önce model
 | OBJ + MTL | Ağ ve malzeme aktarımı. İki dosyayı aynı klasörde tut. |
 | GLB | Metre biriminde, Y ekseni yukarı bakan, renkli ve sabit 3D önizleme. |
 
+## Eskizden CAD ve ön dayanım analizi
+
+- Ölçülendirilmiş çizimleri düzenlenebilir CAD kaynağına çevir. [Eskizden CAD rehberi](skills/engineerr/references/sketch.md), JSON ile tanımlanan çokgen profili ve dairesel delikleri katı modele dönüştürüp STEP, STL ve 3MF çıktısını kontrol eden aracı içerir.
+- [Dayanım analizi rehberi](skills/engineerr/references/strength.md) ve hesaplayıcı ile iki ideal dikdörtgen kiriş durumunda nominal eğilme gerilmesini ve sehim değerini hesapla. Karmaşık parçalar için uygun bir sonlu elemanlar çözücüsü kuruluysa analiz hazırlanabilir ve çalıştırılabilir. Birlikte gelen hesaplayıcı genel amaçlı bir FEA çözücüsü veya dayanım sertifikası değildir.
+
 ## Tasarım rehberleri
 
 [Endüstriyel tasarım](skills/engineerr/references/industrial.md) · [Tolerans ve üretim](skills/engineerr/references/manufacturing.md) · [3D model ve sahne](skills/engineerr/references/mesh.md) · [Çok renkli baskı](skills/engineerr/references/color.md) · [Araçlar ve komutlar](skills/engineerr/references/tools.md) · [Doğrulama ve teslim](skills/engineerr/references/verification.md)
