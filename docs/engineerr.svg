@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 248" role="img" aria-labelledby="name">
+  <title id="name">Engineerr — Industrial design by Demir Sürmeli</title>
+  <path fill="#15191b" d="M0 0H1400V248H0Z"/>
+  <path fill="white" transform="translate(17 8) scale(.18)" d="M297 446 808 145 972 239 456 538ZM282 466 456 564 980 263V404L581 628V714L871 549 937 584V659L580 850V947L892 775 981 822V902L506 1140 282 1008Z"/>
+  <text x="247" y="168" fill="white" font-family="Helvetica,Arial,sans-serif" font-size="151" font-weight="bold" letter-spacing="-9" textLength="665" lengthAdjust="spacingAndGlyphs">Engineerr</text>
+  <g stroke="#fc5d2f" fill="none" stroke-width="2.5">
+    <path d="M985 56V192M1342 56V192M985 124H1342"/>
+    <path fill="#fc5d2f" d="M985 124l20 -6v12zM1342 124l-20 -6v12z"/>
+  </g>
+  <g font-family="monospace" fill="#f4f5f5" font-size="25" text-anchor="middle">
+    <text x="1163" y="100" letter-spacing="1.2">INDUSTRIAL DESIGN</text>
+    <text x="1163" y="169">Demir Sürmeli</text>
+  </g>
+</svg>

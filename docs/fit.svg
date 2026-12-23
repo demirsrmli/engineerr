@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 465" role="img" aria-labelledby="title">
+ <title id="title">Nominal dimensions in mm. Five bores measured from the notch, tested with a separate 12 mm pin.</title>
+ <rect width="1220" height="465" fill="#f7f8f6"/>
+ <g font-family="monospace" fill="#213238">
+  <text x="58" y="58" font-size="25" font-weight="bold">04 / FIT</text>
+  <text x="1162" y="58" text-anchor="end" font-size="22">mm   /   Ø12.00 PIN</text>
+  <g stroke="#26454b" stroke-width="2" fill="#c6dcdd">
+    <path d="M135 133H1085Q1115 133 1115 163V333Q1115 363 1085 363H135Q105 363 105 333V268A20 20 0 0 0 105 228V163Q105 133 135 133Z"/>
+    <g fill="#f7f8f6">
+      <circle cx="230" cy="248" r="61"/><circle cx="420" cy="248" r="62"/>
+      <circle cx="610" cy="248" r="63"/><circle cx="800" cy="248" r="64"/><circle cx="990" cy="248" r="65"/>
+    </g>
+  </g>
+  <path d="M56 248H1164M230 163V336M420 163V336M610 163V336M800 163V336M990 163V336" stroke="#53818b" stroke-dasharray="16 5 3 5" fill="none"/>
+  <path d="M105 121V84M1115 121V84M105 100H564M656 100H1115M105 100l16 -5v10zM1115 100l-16 -5v10z" stroke="#27454c" stroke-width="2"/>
+  <g text-anchor="middle" font-size="25">
+    <text x="610" y="108">101</text>
+    <text x="230" y="410">Ø12.2</text><text x="420" y="410">Ø12.4</text>
+    <text x="610" y="410" fill="#be3a0a" font-weight="bold">Ø12.6</text>
+    <text x="800" y="410">Ø12.8</text><text x="990" y="410">Ø13.0</text>
+  </g>
+  <circle cx="610" cy="248" r="60" fill="#ef682e" stroke="#b53912" stroke-width="1.4"/>
+  <circle cx="610" cy="248" r="56" fill="none" stroke="#ffad81" stroke-width="1.5"/>
+  <path d="M600 248H620M610 238V258" stroke="white" stroke-width="1.6"/>
+ </g>
+</svg>
